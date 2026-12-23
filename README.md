@@ -1,46 +1,46 @@
-# Editorial UI Design
+# 编辑式界面设计
 
-[简体中文](README.zh-CN.md)
+简体中文 · [English](README.en.md)
 
-A reusable Agent Skill for creating bright, editorial application interfaces with classical serif typography, porcelain-silver canvases, translucent cards, crisp white rims and restrained charcoal accents. It works with existing web applications and does not require a particular JavaScript framework, backend, paid font or external design service.
+以古典衬线字体、瓷白银灰背景、半透明卡片、细腻高光和克制留白构成明亮的编辑式界面设计体系。适用于不同网页应用，不依赖特定框架、付费字体或外部设计服务。
 
-## Install and use
+## 安装与使用
 
-Clone or download this repository, then copy the `editorial-ui-design/` directory into your agent's skills directory. In an Agent Skills-compatible environment, ask it to use **editorial-ui-design**. For other tools, provide `SKILL.md` and its referenced files as context. Example prompt:
+克隆或下载本仓库，将 `editorial-ui-design/` 目录复制到你的 Agent 技能目录。在兼容 Agent Skills 的环境中，要求 Agent 使用 **editorial-ui-design**；其他工具可以将 `SKILL.md` 与其引用文件作为上下文。示例提示词：
 
-> Use editorial-ui-design to restyle the account settings and associated controls in this app. Preserve functionality and content, match the established components, and check the result at 390px, 768px and 1440px.
+> 使用 editorial-ui-design 重新设计本应用的账号设置及相关控件，保留功能、内容和已有组件，在 390px、768px 和 1440px 宽度下检查效果。
 
-Open `editorial-ui-design/assets/demo.html` locally in a browser for a dependency-free sample, or use the prefixed CSS and semantic markup as a starting point. The package supplies design guidance and illustrative code; it does not automatically edit a target application.
+本地浏览器打开 `editorial-ui-design/assets/demo.html` 即可查看无依赖示例，也可以直接以带前缀的 CSS 和语义化 HTML 为开发起点。本项目提供设计方法与示例代码，不会自动修改目标应用。
 
-## Design language
+## 设计语言
 
-| Layer | Pattern |
+| 层次 | 规范 |
 | --- | --- |
-| Canvas | #F5F6F8, luminous cool-white appearance |
-| Ink | #2E3036, strong #22242A, secondary #566163 |
-| Typography | Times New Roman / Chinese Song-style serif, 16px body, 32–40px title, 20px section headings |
-| Layout | Floating 224px navigation, 20px outer inset, aligned workspace capped around 1060px |
-| Surfaces | 26px cards, 30px outer chrome, nested 14px controls, pill actions |
-| Material | Pale glass, white specular inset rims and low-opacity layered shadows; one blur layer per stack |
-| Responsive | Single-column cards and compact navigation below 760px; wrap actions and preserve readability |
-| Accessible | Visible keyboard focus, readable ink, high contrast/solid material fallbacks, native controls and semantic landmarks |
+| 背景 | #F5F6F8，明亮的冷调瓷白 |
+| 文字 | #2E3036，强调 #22242A，次级 #566163 |
+| 字体 | Times New Roman / 中文宋体风格，正文 16px，大标题 32–40px，分区标题 20px |
+| 布局 | 224px 悬浮导航，20px 外边距，主内容对齐且宽度约不超过 1060px |
+| 界面材质 | 26px 卡片圆角，30px 外层圆角，14px 内部控件及胶囊按钮 |
+| 质感 | 浅色玻璃、白色内侧高光、低透明度多层阴影；每层容器堆叠仅一处背景模糊 |
+| 响应式 | 小于 760px 时卡片改为单列、导航紧凑化、操作按需换行 |
+| 无障碍 | 清晰键盘焦点、可读文字、高对比及不透明材质降级、原生控件与语义地标 |
 
-## Integration
+## 集成步骤
 
-1. Audit the target app's tokens, layouts, fonts and interaction components.
-2. Map its own primitives to the token values and keep any existing brand identity and behavior.
-3. Apply the glass only to top-level surfaces, with calm flat inner controls and separators.
-4. Verify all states (hover, focus, empty, error, disabled), keyboard navigation, 200% zoom, narrow screens and long translated copy.
-5. Render and inspect actual screens before declaring the redesign complete. Use local/system serif fallbacks unless you have separately licensed fonts.
+1. 检查目标应用已有设计变量、布局、字体和交互组件。
+2. 将现有基础组件映射到本 Skill 的变量，保留品牌和功能。
+3. 仅对顶层容器使用玻璃材质，内部控件和分隔线保持简洁。
+4. 验证悬停、焦点、空态、错误及禁用状态，以及键盘操作、200% 缩放、窄屏和长翻译文本。
+5. 最终实际渲染和检查界面。使用系统衬线字体，或自行确保其他字体的授权。
 
-The sample uses a CSS-only material approximation; no optical refraction shaders, proprietary effects or animations are included. It is not an admin dark-theme system. Accessibility depends on actual content and rendered contrast; the sample is not an accessibility certification.
+示例采用纯 CSS 近似材质，不包含光学折射着色器、专有特效或动画，也不属于后台深色主题。无障碍取决于实际内容与渲染后的对比度，本示例不代表无障碍认证。
 
-## Files
+## 文件结构
 
-- `editorial-ui-design/SKILL.md`: agent procedure and decision rules.
-- `editorial-ui-design/references/design-system.md`: token rationale, layout and component specifications.
-- `editorial-ui-design/references/acceptance.md`: review checklist.
-- `editorial-ui-design/assets/editorial.css`: scoped reusable CSS.
-- `editorial-ui-design/assets/demo.html`: self-contained example using synthetic content.
+- `editorial-ui-design/SKILL.md`：Agent 工作流程与判断规则。
+- `editorial-ui-design/references/design-system.md`：设计变量、布局及组件规范。
+- `editorial-ui-design/references/acceptance.md`：验收清单。
+- `editorial-ui-design/assets/editorial.css`：有作用域的可复用 CSS。
+- `editorial-ui-design/assets/demo.html`：完全虚构内容的独立示例。
 
-MIT licensed. See [LICENSE](LICENSE).
+采用 MIT 许可证，详见 [LICENSE](LICENSE)。
