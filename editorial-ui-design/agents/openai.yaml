@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editorial UI Design"
+  short_description: "Bright serif interfaces with refined glass surfaces"
+  default_prompt: "Use $editorial-ui-design to refine this application with a coherent light editorial design."

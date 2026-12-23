@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editorial design sample</title>
+<link rel="stylesheet" href="editorial.css">
+</head>
+<body class="editorial">
+<a class="ed-skip" href="#content">Skip to content</a>
+<div class="ed-shell">
+  <aside class="ed-nav">
+    <p class="ed-brand">Paper &amp; Ink</p>
+    <nav aria-label="Sample navigation">
+      <ul class="ed-nav-list">
+        <li><a href="#overview" aria-current="location"><svg class="ed-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-7 9 7v10H3zM9 20v-7h6v7"/></svg>Overview</a></li>
+        <li><a href="#preferences"><svg class="ed-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="9" cy="18" r="2" fill="currentColor"/></svg>Preferences</a></li>
+        <li><a href="#details"><svg class="ed-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Details</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <main id="content" class="ed-main">
+    <header class="ed-heading" id="overview">
+      <h1>Workspace preferences</h1>
+      <p class="ed-muted">An example of a quiet, light editorial workspace.</p>
+    </header>
+    <div class="ed-stack">
+      <section class="ed-card">
+        <div class="ed-row">
+          <div><h2>Sample workspace</h2><p class="ed-muted">A fictional profile for a reusable interface example.</p></div>
+          <a class="ed-button ed-primary" href="#preferences">Adjust preferences</a>
+        </div>
+      </section>
+      <section id="preferences" class="ed-card ed-card-group" aria-label="Preferences">
+        <div class="ed-row">
+          <div><h3>Reading layout</h3><p class="ed-muted">Choose how to display the content.</p></div>
+          <select class="ed-field" aria-label="Reading layout"><option>Comfortable</option><option>Compact</option></select>
+        </div>
+        <div class="ed-row">
+          <div><h3>Weekly summary</h3><p class="ed-muted">Example of a native setting control.</p></div>
+          <label><input type="checkbox"> Enabled</label>
+        </div>
+      </section>
+      <div class="ed-grid" id="details">
+        <section class="ed-card"><h2>Clear structure</h2><p class="ed-muted">Single or paired cards share the workspace grid.</p></section>
+        <section class="ed-card"><h2>Quiet materials</h2><p class="ed-muted">Subtle white rims, cool ink and soft shadows.</p></section>
+      </div>
+      <section class="ed-card" aria-label="Example actions">
+        <div class="ed-actions">
+          <a class="ed-button" href="#overview">Back to overview</a>
+          <button type="button" class="ed-button" disabled>Unavailable action</button>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+</body>
+</html>
